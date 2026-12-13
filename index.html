@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Say &amp; Go 嗌到我就出發</title>
 <meta name="description" content="講「飛機」、「地鐵」、「巴士」、「電單車」、「消防車」、「渡輪」、「救護車」或者「的士」，或者講個英文名，睇佢出發！ Say airplane, train, bus, Motorbike, Fire truck, Ferry, ambulance or taxi.">
-<meta name="app-version" content="2026-10-26a-ambulance-name">
+<meta name="app-version" content="2026-12-13-hub-link">
 <meta name="theme-color" content="#4dabf7">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -87,6 +87,8 @@
   @keyframes breathe-btn { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
   .start-note { margin: 0; max-width: 34em; font-size: clamp(15px, 3.2vmin, 24px); font-weight: 700; color: #1c3d8f; }
   #start-status { min-height: 1.4em; margin: 0; font-size: clamp(16px, 3.6vmin, 26px); font-weight: 800; color: #c92a2a; }
+  #backHub{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;margin-top:8px;border-radius:999px;color:#5a3d8a;font-size:clamp(16px,3.2vh,22px);font-weight:800;text-decoration:underline;background:rgba(255,255,255,.75)}
+  #backHub:focus-visible{outline:4px solid #3b2c4a;outline-offset:3px}
 
   /* ---------- Cover ---------- */
   #cover {
@@ -927,6 +929,7 @@
     <button type="button" id="start-btn" aria-describedby="start-note"><span class="zh">開始</span><span class="en" lang="en">Start</span></button>
     <p id="start-note" class="start-note">撳「開始」之後，瀏覽器會問可唔可以用咪高峰，請撳「允許」。<br><span lang="en">After you tap Start, the browser asks to use the microphone. Please tap Allow.</span></p>
     <p id="start-status" aria-hidden="true"></p>
+    <a id="backHub" href="https://julianzhumin.github.io/AstraGarten/">返回星星學樂園</a>
   </main>
 
   <!-- ===== 2. Cover: five big pictures around a big toy microphone; listens for 飛機 / 地鐵 / 巴士 / 電單車 / 消防車 ===== -->
