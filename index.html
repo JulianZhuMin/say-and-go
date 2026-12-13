@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Say &amp; Go 嗌到我就出發</title>
 <meta name="description" content="講「飛機」、「地鐵」、「巴士」、「電單車」、「消防車」、「渡輪」、「救護車」或者「的士」，或者講個英文名，睇佢出發！ Say airplane, train, bus, Motorbike, Fire truck, Ferry, ambulance or taxi.">
-<meta name="app-version" content="2026-12-13-hub-link">
+<meta name="app-version" content="2026-12-13b-back-cover-link">
 <meta name="theme-color" content="#4dabf7">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -89,6 +89,8 @@
   #start-status { min-height: 1.4em; margin: 0; font-size: clamp(16px, 3.6vmin, 26px); font-weight: 800; color: #c92a2a; }
   #backHub{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;margin-top:8px;border-radius:999px;color:#5a3d8a;font-size:clamp(16px,3.2vh,22px);font-weight:800;text-decoration:underline;background:rgba(255,255,255,.75)}
   #backHub:focus-visible{outline:4px solid #3b2c4a;outline-offset:3px}
+  .backHub{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;margin-top:8px;border-radius:999px;color:#5a3d8a;font-size:clamp(16px,3.2vh,22px);font-weight:800;text-decoration:underline;background:rgba(255,255,255,.75)}
+  .backHub:focus-visible{outline:4px solid #3b2c4a;outline-offset:3px}
 
   /* ---------- Cover ---------- */
   #cover {
@@ -1082,6 +1084,7 @@
     <button type="button" id="again-btn" aria-describedby="again-help">
       <span aria-hidden="true">↻</span><span class="txt"><span>再玩過</span><span lang="en">Play again</span></span>
     </button>
+    <a class="backHub" id="backHubEnd" href="https://julianzhumin.github.io/AstraGarten/">返回星星學樂園</a>
     <p id="again-help" class="sr-only">家長用：完場後會自動問你。撳「繼續玩」會再開，咪高峰唔使熄同唔使重新允許。撳「返學樂園」先至熄咪同返星星學樂園。<span lang="en">Parent: Keep playing leaves the mic on. Back to AstraGarten turns the mic off and leaves.</span></p>
 
     <div id="again-confirm" class="overlay" hidden>
